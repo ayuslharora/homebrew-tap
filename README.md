@@ -20,4 +20,10 @@ brew install ayuslharora/tap/claude-touchbar && brew services start claude-touch
 brew install ayuslharora/tap/claude-dictate && brew services start claude-dictate
 ```
 
+**[WhatsApp Touch Bar](https://github.com/ayuslharora/whatsapp-touchbar):** WhatsApp on your MacBook Pro's Touch Bar.
+
+```
+brew install ayuslharora/tap/whatsapp-touchbar && brew services start whatsapp-touchbar
+```
+
 Homebrew builds each app on your Mac. To update them, run `brew upgrade`.
