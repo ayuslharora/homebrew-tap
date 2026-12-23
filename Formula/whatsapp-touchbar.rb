@@ -1,8 +1,8 @@
 class WhatsappTouchbar < Formula
   desc "WhatsApp on the MacBook Pro's Touch Bar"
   homepage "https://github.com/ayuslharora/whatsapp-touchbar"
-  url "https://github.com/ayuslharora/whatsapp-touchbar/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "c6506acaa0030b1801eb4865d4bcfdb1236a440b7fc54cb30aa283fc8a1db232"
+  url "https://github.com/ayuslharora/whatsapp-touchbar/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "3764744581432087a72ee6f316aa7907e47ed89230b0e3a843e40137f1384ada"
   license "MIT"
 
   depends_on macos: :tahoe
