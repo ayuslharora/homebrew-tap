@@ -1,8 +1,8 @@
 class ClaudeDictate < Formula
   desc "Dictate in any app with Claude Code's /voice"
   homepage "https://github.com/ayuslharora/claude-dictate"
-  url "https://github.com/ayuslharora/claude-dictate/archive/refs/tags/v0.3.1.tar.gz"
-  sha256 "9d4865fe0263c5830336b375f152ffda301c53dce2b1921a8ad91085489e9e4a"
+  url "https://github.com/ayuslharora/claude-dictate/archive/refs/tags/v0.3.2.tar.gz"
+  sha256 "a66fc33c2c2980e8b848ac73a68522f60ad2fca20ebd91af31152a0181a0e59b"
   license "MIT"
 
   depends_on macos: :ventura
