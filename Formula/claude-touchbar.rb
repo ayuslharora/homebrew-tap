@@ -1,8 +1,8 @@
 class ClaudeTouchbar < Formula
   desc "Claude Code on the MacBook Pro's Touch Bar"
   homepage "https://github.com/ayuslharora/ClaudeTouchBar"
-  url "https://github.com/ayuslharora/ClaudeTouchBar/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "5e01dc6c264c0ae831a8373768a5f875b9399759c36b14de4249a09239738ce9"
+  url "https://github.com/ayuslharora/ClaudeTouchBar/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "8fe8fc97ff565d8dffa005c21251032776af430de28710f6ff1abb1df6a90669"
   license "MIT"
 
   depends_on macos: :monterey
@@ -22,7 +22,7 @@ class ClaudeTouchbar < Formula
       Start it, now and whenever you log in:
         brew services start claude-touchbar
 
-      Then turn on ClaudeTouchBar in System Settings > Privacy & Security > Accessibility.
+      Then turn on Claude Touch Bar in System Settings > Privacy & Security > Accessibility.
       After an upgrade, macOS may need you to remove it from that list and add it again.
 
       Before uninstalling, disconnect it from Claude Code:
